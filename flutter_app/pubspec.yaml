@@ -1,0 +1,24 @@
+name: pulse_quiz
+description: A modern Android Quiz Application built with Flutter 3.35+ featuring live Open Trivia DB integration, local custom questions, and persistent score tracking.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+  flutter: '>=3.35.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  html_unescape: ^2.0.0
+  http: ^1.4.0
+  provider: ^6.1.5
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

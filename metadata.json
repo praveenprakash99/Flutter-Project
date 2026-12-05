@@ -1,0 +1,8 @@
+{
+  "name": "PulseQuiz — Flutter Android Quiz Studio",
+  "description": "Complete Flutter 3.35+ Android Quiz Application with live interactive simulator, OpenTDB integration, local persistence, and full Dart source explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
